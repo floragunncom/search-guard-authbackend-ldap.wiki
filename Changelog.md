@@ -1,3 +1,6 @@
+## Version 3 (5 OCT 16)
+* Double escape of username/dn fixed
+
 ## Version 2 (10 AUG 16)
 * Fake login feature added
 * Escape user input according to RFC 2254 to prevent LDAP injection
