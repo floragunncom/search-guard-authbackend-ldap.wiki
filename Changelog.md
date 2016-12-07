@@ -1,4 +1,4 @@
-## Version 3 (7 DEC 16)
+## Version 5 (7 DEC 16)
 * Fix rolesearch resolution of {1} placeholder
 * Fix [#227 Enable TLSv1](https://github.com/floragunncom/search-guard/issues/227)
 * Fix [#2 Suppress stacktrace if user roles could not be filled](https://github.com/floragunncom/search-guard-authbackend-ldap/issues/2)
