@@ -3,9 +3,7 @@
 * Fix [#227 Enable TLSv1](https://github.com/floragunncom/search-guard/issues/227)
 * Fix [#2 Suppress stacktrace if user roles could not be filled](https://github.com/floragunncom/search-guard-authbackend-ldap/issues/2)
 
-## Version 4 (skipped)
-
-## Version 3 (5 OCT 16)
+## Version 3+4 (5 OCT 16)
 * Double escape of username/dn fixed
 
 ## Version 2 (10 AUG 16)
