@@ -1,3 +1,9 @@
+## Version 6 (29 DEC 16)
+* Fix [#261 LDAP authz not working with role DN, only role CN](https://github.com/floragunncom/search-guard/issues/261)
+* improved logging, added testcases, code cleanup
+* Merged PR [#1 Add skip_users option](https://github.com/floragunncom/search-guard-authbackend-ldap/pull/1) by @wtakase
+ * Add testcase, add wildcard match behaviour for usernames
+
 ## Version 5 (7 DEC 16)
 * Fix rolesearch resolution of {1} placeholder
 * Fix [#227 Enable TLSv1](https://github.com/floragunncom/search-guard/issues/227)
