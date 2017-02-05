@@ -3,7 +3,7 @@
 
 * [Download for Search Guard 2 and Elasticsearch 2.4.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-authbackend-ldap&v=2.4-6)
 
-* [Download for Search Guard 5 and Elasticsearch 5.0.x/5.1.x]
+* [Download for Search Guard 5 and Elasticsearch 5.0.x/5.1.x/5.2.x]
 (http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-authbackend-ldap&v=5.0-6)
 
 ## Installation
