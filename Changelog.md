@@ -1,3 +1,9 @@
+## Version 7 (23 FEB 17)
+* Add "nested_role_filter" to allow filtering nested roles resolution (mainly for performance reasons)
+* Resolve also nested roles for attribute userroles
+* Introduced "rolesearch_enabled" config
+* Performance optimizations (especially for nested roles resolution)
+
 ## Version 6 (29 DEC 16)
 * Fix [#261 LDAP authz not working with role DN, only role CN](https://github.com/floragunncom/search-guard/issues/261)
 * improved logging, added testcases, code cleanup
