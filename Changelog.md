@@ -1,3 +1,8 @@
+## Version 8 (13 SEP 17)
+* Support for PEM certificates and SSL client authentication
+* fix AccessControlException when dealing with referrals
+* revised logging dependencies
+
 ## Version 7 (23 FEB 17)
 * Add "nested_role_filter" to allow filtering nested roles resolution (mainly for performance reasons)
 * Resolve also nested roles for attribute userroles
