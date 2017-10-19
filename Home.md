@@ -7,6 +7,9 @@
 
 * [Download for Search Guard 5 and Elasticsearch 5.6.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-authbackend-ldap&v=5.6-10)
 
+All versions:
+[Maven central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.floragunn%22%20AND%20a%3A%22dlic-search-guard-authbackend-ldap%22)
+
 ## Installation
 * Copy the .jar file into the ``plugins/search-guard-2/`` or ``plugins/search-guard-5/`` on all nodes
 * Restart all nodes
