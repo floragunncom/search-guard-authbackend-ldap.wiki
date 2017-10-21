@@ -1,3 +1,9 @@
+## Version 10 (18 OCT 17)
+* Fix role resolution issue if DN contains a comma character
+
+## Version 9 (17 SEP 17)
+* Support for ES 5.6
+
 ## Version 8 (13 SEP 17)
 * Support for PEM certificates and SSL client authentication
 * fix AccessControlException when dealing with referrals
