@@ -1,4 +1,7 @@
 # Download
+
+* For Elasticsearch 6 this module comes already bundled with Search Guard 6
+
 * [Download for Search Guard 2 and Elasticsearch 2.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-authbackend-ldap&v=2.3-7)
 
 * [Download for Search Guard 2 and Elasticsearch 2.4.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-authbackend-ldap&v=2.4-7)
