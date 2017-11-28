@@ -1,3 +1,6 @@
+## Version 11 (28 NOV 17)
+* Fix getRoleFromAttribute when using multiple cn [PR #6 by @elarib](https://github.com/floragunncom/search-guard-authbackend-ldap/pull/6)
+
 ## Version 10 (18 OCT 17)
 * Fix role resolution issue if DN contains a comma character
 
